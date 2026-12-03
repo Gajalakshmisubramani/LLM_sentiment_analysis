@@ -85,6 +85,9 @@ http://localhost:8501
 2. Select **Analyze**.
 3. View the sentiment label and confidence score.
 
+<img width="378" height="185" alt="Screenshot 2026-12-03 131413" src="https://github.com/user-attachments/assets/d6b9cde1-e844-40de-b353-8f33de3f9b88" />
+
+
 ### Analyze Reviews from CSV
 
 1. Select **Browse files** in the CSV upload section.
@@ -102,6 +105,8 @@ I am disappointed because my order arrived late.
 ```
 
 The column name must be exactly `review`.
+
+<img width="418" height="418" alt="Screenshot 2026-12-03 131403" src="https://github.com/user-attachments/assets/2aee74fc-f929-4b75-9dc9-deb756d54c44" />
 
 ## How It Works
 
@@ -123,6 +128,4 @@ To deactivate the virtual environment:
 deactivate
 ```
 
-## License
 
-This project is available for educational and learning purposes.
